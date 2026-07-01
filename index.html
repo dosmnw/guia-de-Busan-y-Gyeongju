@@ -1,0 +1,1224 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta http-equiv="Content-Style-Type" content="text/css">
+  <title></title>
+  <meta name="Generator" content="Cocoa HTML Writer">
+  <meta name="CocoaVersion" content="2487.7">
+  <style type="text/css">
+    body {background-color: #fbfaf9}
+    p.p1 {margin: 0.0px 0.0px 12.0px 0.0px; font: 12.0px 'Helvetica Neue'; -webkit-text-stroke: #000000}
+    p.p2 {margin: 0.0px 0.0px 12.0px 0.0px; font: 12.0px 'Helvetica Neue'; -webkit-text-stroke: #000000; min-height: 15.0px}
+    span.s1 {font-kerning: none}
+  </style>
+</head>
+<body>
+<p class="p1"><span class="s1">&lt;!DOCTYPE html&gt;</span></p>
+<p class="p1"><span class="s1">&lt;html lang="es" class="h-full"&gt;</span></p>
+<p class="p1"><span class="s1">&lt;head&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;meta charset="UTF-8"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;title&gt;Busan &amp; Gyeongju Travel Guide - Mi Amigo Español&lt;/title&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;!-- Tailwind CSS --&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;script src="https://cdn.tailwindcss.com"&gt;&lt;/script&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;!-- Lucide Icons (CDN) --&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;script src="https://unpkg.com/lucide@latest"&gt;&lt;/script&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;style&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght=300;400;500;600;700;800&amp;family=Noto+Sans+KR:wght=300;400;500;700;900&amp;display=swap');</span></p>
+<p class="p2"><span class="s1"><span class="Apple-converted-space">        </span></span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>body {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>font-family: 'Plus Jakarta Sans', 'Noto Sans KR', sans-serif;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>background-color: #fcfbfa;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>.custom-scrollbar::-webkit-scrollbar {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>width: 6px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>height: 6px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>.custom-scrollbar::-webkit-scrollbar-track {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>background: #f1f1f1;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>border-radius: 10px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>.custom-scrollbar::-webkit-scrollbar-thumb {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>background: #cbd5e1;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>border-radius: 10px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>.custom-scrollbar::-webkit-scrollbar-thumb:hover {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>background: #94a3b8;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;/style&gt;</span></p>
+<p class="p1"><span class="s1">&lt;/head&gt;</span></p>
+<p class="p1"><span class="s1">&lt;body class="h-full flex flex-col antialiased text-slate-800"&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;!-- APP HEADER --&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;header class="bg-white border-b border-orange-100/60 sticky top-0 z-40 px-4 py-3 flex items-center justify-between shadow-sm"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;div class="flex items-center space-x-2"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;span class="text-2xl"&gt;🇰🇷&lt;/span&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;h1 class="text-base font-extrabold tracking-tight text-slate-900 flex items-center gap-1.5"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>Busan &amp; Gyeongju &lt;span class="text-xs bg-orange-100 text-orange-700 px-2 py-0.5 rounded-full font-semibold"&gt;Amigo&lt;/span&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;/h1&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;p class="text-[10px] text-slate-500 font-medium"&gt;Guía de viaje interactiva&lt;/p&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;div class="flex items-center space-x-2"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;button onclick="switchTab('favorites')" class="relative p-2 rounded-full hover:bg-slate-50 transition-colors"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;i data-lucide="heart" class="w-5 h-5 text-rose-500 fill-rose-500"&gt;&lt;/i&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;span id="fav-count" class="absolute -top-1 -right-1 bg-rose-600 text-white text-[10px] font-bold w-4 h-4 rounded-full flex items-center justify-center"&gt;0&lt;/span&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;/button&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;/header&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;!-- MAIN CONTAINER --&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;main class="flex-1 overflow-y-auto pb-24 max-w-lg mx-auto w-full px-4 pt-4 custom-scrollbar"&gt;</span></p>
+<p class="p2"><span class="s1"><span class="Apple-converted-space">        </span></span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;!-- WELCOME BANNER --&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;div id="welcome-banner" class="bg-gradient-to-r from-orange-500 to-amber-500 rounded-3xl p-5 text-white mb-6 shadow-md relative overflow-hidden"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;div class="absolute -right-8 -bottom-8 opacity-10 text-9xl"&gt;🌊&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;span class="text-xs font-bold uppercase tracking-wider bg-white/20 px-3 py-1 rounded-full backdrop-blur-sm"&gt;¡Bienvenido a Corea!&lt;/span&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;h2 class="text-2xl font-bold mt-2.5 leading-tight"&gt;Explora la magia real de Busan y la mística Gyeongju&lt;/h2&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;p class="text-xs text-orange-50/90 mt-1.5 font-light"&gt;Disfruta de landscapes tradicionales, templos milenarios, callejones de dramas y comida exquisita libre de picante.&lt;/p&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;!-- SEARCH BAR --&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;div class="mb-5 relative"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;span class="absolute inset-y-0 left-0 flex items-center pl-3 pointer-events-none text-slate-400"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;i data-lucide="search" class="w-4 h-4"&gt;&lt;/i&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;/span&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;input type="text" id="search-input" oninput="handleSearch()" placeholder="Buscar lugares, platos o frases..." class="w-full pl-9 pr-4 py-2.5 bg-white border border-slate-200 rounded-2xl text-sm focus:outline-none focus:ring-2 focus:ring-orange-400/50 focus:border-orange-500 transition-all shadow-sm"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;!-- SECTION TABS --&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;div class="grid grid-cols-4 gap-1.5 bg-slate-100/80 p-1.5 rounded-2xl mb-6 text-xs font-semibold"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;button id="tab-btn-places" onclick="switchTab('places')" class="py-2.5 rounded-xl text-center transition-all bg-white text-slate-900 shadow-sm flex flex-col items-center justify-center gap-1"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;i data-lucide="map-pin" class="w-4 h-4 text-orange-500"&gt;&lt;/i&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;span&gt;Lugares&lt;/span&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;/button&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;button id="tab-btn-popular" onclick="switchTab('popular')" class="py-2.5 rounded-xl text-center transition-all text-slate-600 hover:text-slate-900 flex flex-col items-center justify-center gap-1"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;i data-lucide="sparkles" class="w-4 h-4 text-amber-500"&gt;&lt;/i&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;span&gt;Top Hits&lt;/span&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;/button&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;button id="tab-btn-food" onclick="switchTab('food')" class="py-2.5 rounded-xl text-center transition-all text-slate-600 hover:text-slate-900 flex flex-col items-center justify-center gap-1"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;i data-lucide="utensils" class="w-4 h-4 text-emerald-500"&gt;&lt;/i&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;span&gt;Comida&lt;/span&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;/button&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;button id="tab-btn-phrases" onclick="switchTab('phrases')" class="py-2.5 rounded-xl text-center transition-all text-slate-600 hover:text-slate-900 flex flex-col items-center justify-center gap-1"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;i data-lucide="message-square" class="w-4 h-4 text-blue-500"&gt;&lt;/i&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;span&gt;Idioma&lt;/span&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;/button&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;!-- VIEW: PLACES (Traditional, Alley, Rural, Gyeongju) --&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;section id="view-places" class="tab-view block"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;div class="flex items-center justify-between mb-4"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;h3 class="font-bold text-slate-900 text-base"&gt;Rutas &amp; Naturaleza&lt;/h3&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;div class="flex space-x-1" id="places-filter"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;button onclick="filterPlaces('all')" class="place-filter-btn px-2.5 py-1 text-[10px] font-semibold rounded-full bg-slate-900 text-white transition-all"&gt;Todos&lt;/button&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;button onclick="filterPlaces('busan')" class="place-filter-btn px-2.5 py-1 text-[10px] font-semibold rounded-full bg-white border border-slate-200 text-slate-600 hover:bg-slate-50 transition-all"&gt;Busan&lt;/button&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;button onclick="filterPlaces('gyeongju')" class="place-filter-btn px-2.5 py-1 text-[10px] font-semibold rounded-full bg-white border border-slate-200 text-slate-600 hover:bg-slate-50 transition-all"&gt;Gyeongju&lt;/button&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;div id="places-list" class="space-y-4"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;!-- Inserted Dynamically --&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;/section&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;!-- VIEW: POPULAR HITS (Famous Touristic spots) --&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;section id="view-popular" class="tab-view hidden"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;h3 class="font-bold text-slate-900 text-base mb-4"&gt;Atracciones Populares de Busan&lt;/h3&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;div id="popular-list" class="space-y-4"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;!-- Inserted Dynamically --&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;/section&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;!-- VIEW: FOOD (15 Non-spicy) --&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;section id="view-food" class="tab-view hidden"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;div class="flex items-center justify-between mb-4"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;h3 class="font-bold text-slate-900 text-base"&gt;Gastronomía No Picante 🍲&lt;/h3&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;div class="flex space-x-1" id="food-filter"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;button onclick="filterFood('all')" class="food-filter-btn px-2 py-1 text-[10px] font-semibold rounded-full bg-slate-900 text-white transition-all"&gt;Todos&lt;/button&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;button onclick="filterFood('carnes')" class="food-filter-btn px-2 py-1 text-[10px] font-semibold rounded-full bg-white border border-slate-200 text-slate-600 hover:bg-slate-50 transition-all"&gt;Carnes&lt;/button&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;button onclick="filterFood('sopas')" class="food-filter-btn px-2 py-1 text-[10px] font-semibold rounded-full bg-white border border-slate-200 text-slate-600 hover:bg-slate-50 transition-all"&gt;Sopas/Fideos&lt;/button&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;button onclick="filterFood('variados')" class="food-filter-btn px-2 py-1 text-[10px] font-semibold rounded-full bg-white border border-slate-200 text-slate-600 hover:bg-slate-50 transition-all"&gt;Fritos/Otros&lt;/button&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;div id="food-list" class="grid grid-cols-1 gap-4"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;!-- Inserted Dynamically --&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;/section&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;!-- VIEW: PHRASES (survival Korean) --&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;section id="view-phrases" class="tab-view hidden"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;h3 class="font-bold text-slate-900 text-base mb-2"&gt;Manual de Supervivencia Coreana&lt;/h3&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;p class="text-xs text-slate-500 mb-4"&gt;¡Muéstraselo al taxista o al camarero cuando necesites ayuda!&lt;/p&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;div id="phrases-list" class="space-y-3"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;!-- Inserted Dynamically --&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;/section&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;!-- VIEW: FAVORITES --&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;section id="view-favorites" class="tab-view hidden"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;h3 class="font-bold text-slate-900 text-base mb-2"&gt;Mi Plan de Viaje ❤️&lt;/h3&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;p class="text-xs text-slate-500 mb-4"&gt;Aquí se guardan tus lugares y comidas favoritas.&lt;/p&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;div id="favorites-list" class="space-y-4"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;!-- Inserted Dynamically --&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;/section&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;/main&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;!-- FOOTER NAV BAR (MOBILE FOCUS) --&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;nav class="fixed bottom-0 inset-x-0 bg-white border-t border-slate-100 py-2.5 px-6 flex justify-around items-center z-40 shadow-lg max-w-lg mx-auto rounded-t-3xl"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;button onclick="switchTab('places')" class="nav-btn flex flex-col items-center text-orange-600 animate-none" id="nav-places"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;i data-lucide="map" class="w-5 h-5"&gt;&lt;/i&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;span class="text-[9px] mt-1 font-bold"&gt;Rutas&lt;/span&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;/button&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;button onclick="switchTab('popular')" class="nav-btn flex flex-col items-center text-slate-400" id="nav-popular"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;i data-lucide="compass" class="w-5 h-5"&gt;&lt;/i&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;span class="text-[9px] mt-1 font-medium"&gt;Imprescindibles&lt;/span&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;/button&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;button onclick="switchTab('food')" class="nav-btn flex flex-col items-center text-slate-400" id="nav-food"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;i data-lucide="utensils" class="w-5 h-5"&gt;&lt;/i&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;span class="text-[9px] mt-1 font-medium"&gt;Comer&lt;/span&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;/button&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;button onclick="switchTab('phrases')" class="nav-btn flex flex-col items-center text-slate-400" id="nav-phrases"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;i data-lucide="languages" class="w-5 h-5"&gt;&lt;/i&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;span class="text-[9px] mt-1 font-medium"&gt;Idioma&lt;/span&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;/button&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;/nav&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;!-- CARD DETAIL MODAL --&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;div id="detail-modal" class="fixed inset-0 bg-black/50 hidden items-end justify-center z-50 p-4 transition-all duration-300"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;div class="bg-white rounded-3xl w-full max-w-md max-h-[85vh] overflow-y-auto custom-scrollbar p-6 shadow-2xl relative transform translate-y-full transition-transform duration-300" id="modal-content"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;button onclick="closeModal()" class="absolute right-4 top-4 bg-slate-100 hover:bg-slate-200 text-slate-600 p-2 rounded-full transition-colors"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;i data-lucide="x" class="w-5 h-5"&gt;&lt;/i&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;/button&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;div id="modal-body-content"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;!-- Inserted dynamically --&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;!-- NOTIFICATION TOAST --&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;div id="toast" class="fixed top-20 left-1/2 transform -translate-x-1/2 bg-slate-900 text-white text-xs px-4 py-2.5 rounded-full shadow-lg z-50 opacity-0 transition-opacity duration-300 pointer-events-none flex items-center space-x-2"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;i data-lucide="check" class="w-4 h-4 text-emerald-400"&gt;&lt;/i&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;span id="toast-text"&gt;Copiado con éxito&lt;/span&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;!-- SCRIPT SECTION --&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;script&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>// Data Structures</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>const places = [</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>{</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>id: "hocheon",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>city: "busan",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>title_es: "Hocheon Village (Barrio Hocheon)",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>title_kr: "호천마을",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>emoji: "🎬",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>bg_color: "from-blue-500/10 to-indigo-500/10",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>icon_color: "text-indigo-600",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>desc_es: "Famoso por ser el escenario del K-drama 'Fight for My Way'. Un barrio auténtico construido en colinas con casas coloridas.",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>magia_es: "Visítalo al atardecer. Sus románticas farolas de color naranja te harán sentir dentro de un melodrama retro coreano de los 90.",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>consejo_es: "Sube a la plataforma cultural de Hocheon para ver escenarios del rodaje y disfrutar de las luces de la ciudad.",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>tag: "K-Drama",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>address_kr: "부산 부산진구 엄광로 491",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>address_es: "491, Eomgwang-ro, Busanjin-gu, Busan",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>kakao_query: "호천마을"</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>},</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>{</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>id: "huinnyeoul",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>city: "busan",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>title_es: "Huinnyeoul Culture Village",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>title_kr: "흰여울문화마을",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>emoji: "🌊",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>bg_color: "from-sky-500/10 to-blue-500/10",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>icon_color: "text-sky-700",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>desc_es: "Un precioso callejón costero construido al borde de un acantilado. Sus estrechas calles blancas miran al mar y albergan acogedoras cafeterías artísticas.",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>magia_es: "El contraste de los muros pintados de azul y blanco con el mar infinito de fondo. Aquí se rodó la aclamada película coreana 'The Attorney'.",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>consejo_es: "Camina despacio por los túneles costeros y sube las escaleras de colores. Es ideal para relajarse y hacer fotos espectaculares.",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>tag: "Cine &amp; Mar",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>address_kr: "부산 영도구 영선동4가 1043",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>address_es: "1043, Yeongseon-dong 4-ga, Yeongdo-gu, Busan",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>kakao_query: "흰여울문화마을"</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>},</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>{</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>id: "bosudong",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>city: "busan",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>title_es: "Bosu-dong Book Street",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>title_kr: "보수동 책방골목",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>emoji: "📚",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>bg_color: "from-amber-500/10 to-orange-500/10",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>icon_color: "text-amber-700",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>desc_es: "Callejón con 70 años de antigüedad que alberga decenas de librerías repletas de textos ap일고의 second-hand books.",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>magia_es: "El nostálgico olor a papel viejo y el estrecho pasillo techado te sumergirán instantáneamente en una atmósfera analógica.",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>consejo_es: "Busca alguna pequeña cafetería escondida dentro del callejón para disfrutar del silencio histórico.",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>tag: "Analógico",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>address_kr: "부산 중구 대청로 67-1",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>address_es: "67-1, Daecheong-ro, Jung-gu, Busan",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>kakao_query: "보수동 책방골목"</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>},</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>{</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>id: "ahopsan",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>city: "busan",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>title_es: "Bosque Ahopsan (Gijang)",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>title_kr: "아홉산숲",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>emoji: "🎋",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>bg_color: "from-green-600/10 to-teal-600/10",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>icon_color: "text-emerald-800",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>desc_es: "Un impresionante bosque privado de bambú preservado celosamente por una sola familia durante más de 400 años en Gijang.",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>magia_es: "Caminar bajo el susurro del viento entre colosales cañas de bambú verde que tocan el cielo. Es el escenario de dramas fantásticos como 'The King: Eternal Monarch'.",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>consejo_es: "Lleva calzado cómodo. El aire fresco y la mística paz del bosque son una recarga total de energía natural.",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>tag: "Naturaleza Zen",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>address_kr: "부산 기장군 철마면 미동길 37-1",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>address_es: "37-1, Midong-gil, Cheolma-myeon, Gijang-gun, Busan",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>kakao_query: "아홉산숲"</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>},</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>{</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>id: "wiyangji",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>city: "busan",<span class="Apple-converted-space"> </span></span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>title_es: "Estanque Wiyangji (Miryang)",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>title_kr: "밀양 위양지",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>emoji: "🏞️",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>bg_color: "from-cyan-500/10 to-teal-500/10",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>icon_color: "text-cyan-700",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>desc_es: "Un idílico estanque forestal rodeado de sauces y flores de nieve. Escenario del K-drama 'Moon Lovers: Scarlet Heart Ryeo'.",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>magia_es: "El pabellón tradicional 'Wanjaejeong' flota sobre el agua, reflejándose perfectamente como en una pintura zen.",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>consejo_es: "Ubicado a 40 minutos en tren desde Busan. El paseo circular es plano, idóneo para respirar aire puro.",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>tag: "Naturaleza",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>address_kr: "경남 밀양시 부북면 위양리 279-2",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>address_es: "279-2, Wiyang-ri, Bubuk-myeon, Miryang-si, Gyeongsangnam-do",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>kakao_query: "위양지"</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>},</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>// BUSAN ADDITIONS</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>{</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>id: "gwangalli",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>city: "busan",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>title_es: "Playa de Gwangalli",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>title_kr: "광안리해수욕장",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>emoji: "🌉",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>bg_color: "from-blue-600/10 to-cyan-500/10",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>icon_color: "text-blue-600",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>desc_es: "Una de las playas urbanas más icónicas de Busan, famosa por su gran puente colgante iluminado con miles de colores LED.",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>magia_es: "Los espectáculos masivos nocturnos de drones de los sábados por la noche y las hermosas cafeterías frente a la bahía.",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>consejo_es: "Es el mejor lugar de la ciudad para pasear por la noche. Consigue unos aperitivos ligeros y disfruta de la brisa marina.",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>tag: "Playa &amp; Luces",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>address_kr: "부산 수영구 광안해변로 219",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>address_es: "219, Gwanganhaeban-ro, Suyeong-gu, Busan",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>kakao_query: "광안리해수욕장"</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>},</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>{</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>id: "songdocable",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>city: "busan",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>title_es: "Teleférico de Songdo",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>title_kr: "송도해상케이블카",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>emoji: "🚡",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>bg_color: "from-sky-500/10 to-indigo-500/10",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>icon_color: "text-sky-600",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>desc_es: "Vuela sobre el agua a 86 metros de altura en un moderno teleférico con cabinas de suelo de cristal que une la bahía.",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>magia_es: "Una vista de 360 grados de los barcos en el mar, el puente Namhangdae y los hermosos acantilados rocosos costeros.",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>consejo_es: "Al llegar a la estación superior, puedes pasear por el bosque colgante y el camino flotante de Songdo.",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>tag: "Aventura Marina",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>address_kr: "부산 서구 송도해변로 171",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>address_es: "171, Songdoheabeon-ro, Seo-gu, Busan",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>kakao_query: "송도해상케이블카"</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>},</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>{</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>id: "oryukdo",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>city: "busan",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>title_es: "Mirador de Cristal Oryukdo",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>title_kr: "오륙도 스카이워크",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>emoji: "👣",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>bg_color: "from-teal-500/10 to-emerald-500/10",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>icon_color: "text-teal-600",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>desc_es: "Una pasarela transparente con forma de herradura construida sobre un acantilado de 35 metros de altura sobre las olas del océano.",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>magia_es: "El sonido de las olas rompiendo debajo de tus pies y las espectaculares formaciones rocosas de las islas que cambian de forma.",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>consejo_es: "Te facilitarán unos protectores de tela para tus zapatos antes de ingresar para cuidar el cristal. ¡Trae tu cámara!",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>tag: "Acantilado",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>address_kr: "부산 남구 오륙도로 137",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>address_es: "137, Oryukdo-ro, Nam-gu, Busan",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>kakao_query: "오륙도스카이워크"</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>},</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>// GYEONGJU ADDITIONS</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>{</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>id: "yangdong",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>city: "gyeongju",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>title_es: "Aldea Histórica de Yangdong",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>title_kr: "경주 양동마을",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>emoji: "🌾",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>bg_color: "from-emerald-500/10 to-green-500/10",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>icon_color: "text-emerald-700",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>desc_es: "Patrimonio Mundial de la UNESCO. Una espectacular aldea de clanes de la dinastía Joseon donde la gente aún vive hoy día.",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>magia_es: "Casas con techos de paja auténticos y grandes residencias con tejas clásicas rodeadas de naturaleza y plantaciones de loto.",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>consejo_es: "Haz una excursión de un día desde Busan (1 hora aprox). Es el campo tradicional coreano más acogedor.",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>tag: "UNESCO",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>address_kr: "경북 경주시 강동면 양동마을길 134",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>address_es: "134, Yangdongmaeul-gil, Gangdong-myeon, Gyeongju-si, Gyeongsangbuk-do",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>kakao_query: "경주 양동마을"</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>},</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>{</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>id: "donggung",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>city: "gyeongju",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>title_es: "Palacio Donggung y Estanque Wolji",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>title_kr: "동궁과 월지",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>emoji: "🌙",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>bg_color: "from-yellow-500/10 to-amber-600/10",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>icon_color: "text-amber-700",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>desc_es: "El antiguo palacio real secundario del Reino de Silla. Es considerado el paisaje nocturno histórico más hermoso e impresionante de toda Corea.",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>magia_es: "Los pabellones de madera tradicionales iluminados a la perfección se reflejan sobre el agua quieta del estanque, creando un espejo de fantasía.",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>consejo_es: "Visítalo strictly de noche. La iluminación se enciende al atardecer y te dejará sin palabras.",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>tag: "Magia Nocturna",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>address_kr: "경북 경주시 원화로 102",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>address_es: "102, Wonhwa-ro, Gyeongju-si, Gyeongsangbuk-do",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>kakao_query: "동궁과 월지"</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>},</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>{</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>id: "daereungwon",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>city: "gyeongju",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>title_es: "Tumbas Reales Daereungwon &amp; Cheomseongdae",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>title_kr: "대릉원 &amp; 첨성대",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>emoji: "👑",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>bg_color: "from-emerald-600/10 to-teal-500/10",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>icon_color: "text-emerald-600",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>desc_es: "Un parque místico y verde en el centro de Gyeongju que alberga gigantescas tumbas de reyes antiguos que parecen verdes colinas naturales.",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>magia_es: "Caminar junto al observatorio astronómico Cheomseongdae (el más antiguo de Asia) rodeado de enormes campos de flores de temporada.",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>consejo_es: "Entra a la tumba 'Cheonmachong' para ver cómo se estructuraban estos monumentos por dentro. ¡Es un viaje al año 500!",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>tag: "Reino de Silla",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>address_kr: "경북 경주시 계림로 9",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>address_es: "9, Gyerim-ro, Gyeongju-si, Gyeongsangbuk-do",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>kakao_query: "대릉원"</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>},</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>{</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>id: "hwangridan",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>city: "gyeongju",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>title_es: "Hwangridan-gil",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>title_kr: "황리단길",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>emoji: "☕",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>bg_color: "from-purple-500/10 to-pink-500/10",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>icon_color: "text-purple-700",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>desc_es: "La calle de moda en Gyeongju. Un encantador callejón donde las casas tradicionales coreanas (Hanok) han sido transformadas en modernas cafeterías y tiendas de diseño.",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>magia_es: "El contraste perfecto entre la arquitectura histórica tejada de madera y la vibrante cultura juvenil moderna de Corea.",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>consejo_es: "Prueba el famoso dulce '10 Won Bread' (pan caliente relleno de queso hilado) mientras paseas por sus tiendas de souvenirs únicos.",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>tag: "Hanok &amp; Café",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>address_kr: "경북 경주시 포석로 1080",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>address_es: "1080, Poseok-ro, Gyeongju-si, Gyeongsangbuk-do",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>kakao_query: "황리단길"</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>},</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>{</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>id: "bulguksa",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>city: "gyeongju",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>title_es: "Templo de Bulguksa",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>title_kr: "불국사",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>emoji: "🏯",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>bg_color: "from-orange-500/10 to-red-500/10",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>icon_color: "text-orange-700",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>desc_es: "La obra maestra del arte budista coreano y Patrimonio Mundial de la UNESCO. Alberga hermosas pagodas de piedra de más de 1200 años de historia.",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>magia_es: "Las grandes escaleras y terrazas de piedra que representan el paso del mundo terrenal al mundo budista celestial.",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>consejo_es: "Es uno de los monumentos históricos más importantes del país. Te aconsejamos ir temprano en la mañana para disfrutar de su paz.",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>tag: "UNESCO Silla",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>address_kr: "경북 경주시 불국로 385",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>address_es: "385, Bulguk-ro, Gyeongju-si, Gyeongsangbuk-do",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>kakao_query: "불국사"</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>},</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>{</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>id: "woljeonggyo",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>city: "gyeongju",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>title_es: "Puente Woljeonggyo",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>title_kr: "월정교",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>emoji: "🌉",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>bg_color: "from-yellow-400/10 to-amber-500/10",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>icon_color: "text-amber-600",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>desc_es: "Un magnífico y grandioso puente de madera techado reconstruido meticulosamente siguiendo los vestigios del período antiguo de Silla.",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>magia_es: "La impresionante simetría de su arquitectura reflejada sobre el agua cristalina del río Namcheon al atardecer.",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>consejo_es: "Puedes cruzarlo por dentro de manera gratuita. En el segundo piso hay una pequeña sala con la historia de su reconstrucción.",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>tag: "Fotogenia Pura",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>address_kr: "경북 경주시 교동 274",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>address_es: "274, Gyo-dong, Gyeongju-si, Gyeongsangbuk-do",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>kakao_query: "월정교"</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>},</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>{</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>id: "gyeongjumuseum",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>city: "gyeongju",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>title_es: "Museo Nacional de Gyeongju",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>title_kr: "국립경주박물관",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>emoji: "🏛️",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>bg_color: "from-zinc-500/10 to-slate-500/10",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>icon_color: "text-slate-700",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>desc_es: "El museo arqueológico más fascinante de la región, donde se exponen las coronas de oro real, espadas y misteriosos tesoros de Silla.",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>magia_es: "La legendaria campana de bronce del Rey Seongdeok, famosa en todo el mundo por la asombrosa acústica de su repique.",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>consejo_es: "La entrada a la colección principal es completamente libre y gratuita. Ofrece una lección de historia visual ideal.",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>tag: "Tesoro de Oro",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>address_kr: "경북 경주시 일정로 186",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>address_es: "186, Iljeong-ro, Gyeongju-si, Gyeongsangbuk-do",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>kakao_query: "국립경주박물관"</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>];</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>const popular = [</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>{</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>id: "gamcheon",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>title_es: "Gamcheon Culture Village",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>title_kr: "감천문화마을",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>emoji: "🎨",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>bg_color: "from-rose-500/10 to-orange-500/10",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>desc_es: "La llamada 'Santorini' coreana. Una colorida obra de arte colectiva en una ladera donde antes vivían refugiados. Murales de arte, esculturas icónicas y cafeterías pintorescas.",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>consejo_es: "¡Imperdible! No te vayas sin tomarte una foto de espaldas junto a la emblemática estatua del Principito.",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>tag: "Top #1",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>address_kr: "부산 사하구 감내2로 203",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>address_es: "203, Gamnae 2-ro, Saha-gu, Busan",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>kakao_query: "감천문화마을"</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>},</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>{</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>id: "blueline",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>title_es: "Haeundae Blueline Park",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>title_kr: "해운대 블루라인파크",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>emoji: "🚂",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>bg_color: "from-sky-500/10 to-indigo-500/10",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>desc_es: "Una fantástica atracción turística donde viajas en pequeñas cabinas de tren autopropulsadas ('Sky Capsule') de colores por una vía suspendida sobre el mar.",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>consejo_es: "Imprescindible reservar con antelación online para la ruta Mipo ➡️ Cheongsapo durante la hora dorada del atardecer.",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>tag: "De Moda",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>address_kr: "부산 해운대구 달맞이길62번길 13",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>address_es: "13, Dalmaji-gil 62beon-gil, Haeundae-gu, Busan",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>kakao_query: "해운대 블루라인파크"</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>},</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>{</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>id: "biff",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>title_es: "BIFF Square &amp; Mercado Gukje",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>title_kr: "BIFF광장 &amp; 국제시장",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>emoji: "🛍️",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>bg_color: "from-purple-500/10 to-pink-500/10",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>desc_es: "El corazón bullicioso de Busan donde se celebra el Festival Internacional de Cine, conectado directamente con el inmenso mercado tradicional de Gukje.",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>consejo_es: "Prueba el famoso dulce callejero Hotteok de semillas en la plaza BIFF.",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>tag: "Cultura",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>address_kr: "부산 중구 구덕로 58-1",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>address_es: "58-1, Gudeok-ro, Jung-gu, Busan",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>kakao_query: "BIFF광장"</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>];</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>const foods = [</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>{ id: 1, type: "carnes", name_kr: "불고기", name_es: "Bulgogi", desc: "Ternera fina marinada en salsa de soja dulce, ajo y sésamo.", tip: "Se suele cocinar en la mesa y comer con arroz.", emoji: "🥩" },</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>{ id: 2, type: "carnes", name_kr: "갈비찜", name_es: "Galbijjim", desc: "Estofado de costillas de ternera súper tenderas con verduras.", tip: "La carne es tan suave que se desprende sola del hueso.", emoji: "🍖" },</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>{ id: 3, type: "carnes", name_kr: "삼겹살", name_es: "Samgyeopsal", desc: "Panceta de cerdo a la parrilla de carbón.", tip: "Se envuelve en lechuga con ajo y salsa 'Ssamjang' de soja dulce.", emoji: "🥓" },</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>{ id: 4, type: "carnes", name_kr: "치즈닭갈비", name_es: "Dakgalbi con Queso", desc: "Pollo salteado con verduras y abundante queso fundido.", tip: "Pídelo 'Ganjang' (Salsa de soja) o 'Sin picante'.", emoji: "🧀" },</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>{ id: 5, type: "carnes", name_kr: "간장치킨", name_es: "Ganjang Chicken", desc: "Pollo frito coreano crujiente bañado en salsa de soja dulce y ajo.", tip: "La textura super crujiente is inigualable.", emoji: "🍗" },</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>{ id: 6, type: "sopas", name_kr: "갈비탕", name_es: "Galbitang", desc: "Sopa clara y reconstituyente de costilla de ternera con fideos.", tip: "Sabor profundo y limpio ideal para reponer fuerzas.", emoji: "🥣" },</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>{ id: 7, type: "sopas", name_kr: "삼계탕", name_es: "Samgyetang", desc: "Sopa de pollo entero relleno de arroz glutinoso, ginseng y ajo.", tip: "Muy saludable y parecida a la sopa de pollo tradicional española.", emoji: "🐔" },</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>{ id: 8, type: "sopas", name_kr: "잡채", name_es: "Japchae", desc: "Fideos elásticos de batata salteados con verduras, carne y sésamo.", tip: "Es el plato festivo número uno de Corea.", emoji: "🍜" },</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>{ id: 9, type: "sopas", name_kr: "칼국수", name_es: "Kalguksu", desc: "Fideos de trigo cortados a mano en caldo de verduras o marisco.", tip: "Muy sabroso para comer en mercados tradicionales costeros.", emoji: "🍥" },</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>{ id: 10, type: "sopas", name_kr: "설렁탕", name_es: "Seolleongtang", desc: "Sopa de caldo de huesos de buey cocinado a fuego lento por horas.", tip: "Se sirve sin sazonar; añade sal y cebolleta a tu gusto.", emoji: "🐮" },</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>{ id: 11, type: "variados", name_kr: "해물파전", name_es: "Haemul Pajeon", desc: "Tortita crujiente de cebolleta y mariscos variados.", tip: "Similar a una tortilla salada. Moja las piezas en salsa de soja.", emoji: "🥞" },</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>{ id: 12, type: "variados", name_kr: "만두", name_es: "Mandu", desc: "Empanadillas coreanas rellenas de carne de cerdo y verduras.", tip: "Pídelas 'Gun-mandu' (fritas) o 'Mul-mandu' (al vapor).", emoji: "🥟" },</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>{ id: 13, type: "variados", name_kr: "떡갈비", name_es: "Tteokgalbi", desc: "Hamburguesitas de ternera picada y caramelizada a la parrilla.", tip: "Textura jugosa y sabor ahumado, ideal para principiantes.", emoji: "🧆" },</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>{ id: 14, type: "variados", name_kr: "안동찜닭", name_es: "Andong Jjimdak", desc: "Pollo estofado con patatas, verduras y fideos en salsa de soja.", tip: "Pide que retiren las guindillas secas decorativas antes.", emoji: "🍲" },</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>{ id: 15, type: "variados", name_kr: "비빔밥", name_es: "Bibimbap con salsa de soja", desc: "Arroz con verduras variadas decorado con un huevo frito.", tip: "Pide salsa de soja en lugar del clásico Gochujang picante.", emoji: "🍳" }</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>];</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>const phrases = [</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>{ kr: "안 매운 음식으로 주세요.", es: "Por favor, hágalo sin picante.", pr: "An-mae-un eum-sik-eu-ro ju-se-yo." },</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>{ kr: "고추장은 따로 주세요.", es: "Por favor, traiga la salsa aparte.", pr: "Go-chu-jang-eun dda-ro ju-se-yo." },</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>{ kr: "이거 아주 맛있어요!", es: "¡Esto está delicioso!", pr: "I-geo a-ju ma-si-sseo-yo!" },</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>{ kr: "감사합니다.", es: "Gracias.", pr: "Gam-sa-ham-ni-da." },</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>{ kr: "여기로 가주세요.", es: "Por favor, lléveme aquí. (Para taxis/mapa)", pr: "Yeo-gi-ro ga-ju-se-yo." },</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>{ kr: "이름이 뭐예요?", es: "¿Cómo se llama esto?", pr: "I-reum-i mwo-yeo-yo?" },</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>{ kr: "화장실 어디예요?", es: "¿Dónde está el baño?", pr: "Hwa-jang-sil eo-di-yeo-yo?" },</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>{ kr: "얼마예요?", es: "¿Cuánto cuesta?", pr: "Eol-ma-yeo-yo?" },</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>// NEWLY ADDED PHRASES (8 Essential Travel Phrases)</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>{ kr: "물 좀 주세요.", es: "Por favor, deme agua.", pr: "Mul jom ju-se-yo." },</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>{ kr: "와이파이 비밀번호가 뭐예요?", es: "¿Cuál es la contraseña del Wi-Fi?", pr: "Wa-i-pa-i bi-mil-beon-ho-ga mwo-yeo-yo?" },</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>{ kr: "카드로 계산할 수 있나요?", es: "¿Puedo pagar con tarjeta?", pr: "Ka-deu-ro gye-san-hal su in-na-yo?" },</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>{ kr: "도와주세요.", es: "Por favor, ayúdeme.", pr: "Do-wa-ju-se-yo." },</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>{ kr: "영어 메뉴판 있나요?", es: "¿Tienen menú en inglés?", pr: "Yeong-eo me-nyu-pan in-na-yo?" },</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>{ kr: "사진 좀 찍어주실 수 있나요?", es: "¿Podría tomarnos una foto, por favor?", pr: "Sa-jin jom ddik-eo-ju-sil su in-na-yo?" },</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>{ kr: "버스 정류장이 어디예요?", es: "¿Dónde está la parada de autobús?", pr: "Beo-seu jeong-ryu-jang-i eo-di-yeo-yo?" },</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>{ kr: "채식 메뉴가 있나요?", es: "¿Tiene opciones vegetarianas?", pr: "Chae-sik me-nyu-ga in-na-yo?" }</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>];</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>// App state</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>let activeTab = 'places';</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>let currentPlacesFilter = 'all';</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>let currentFoodFilter = 'all';</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>let activeFavorites = [];</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>// Initialization</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>window.onload = function() {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>// Load favorites from memory</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>activeFavorites = JSON.parse(localStorage.getItem('busan_travel_favs')) || [];</span></p>
+<p class="p2"><span class="s1"><span class="Apple-converted-space">            </span></span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>// Build UI components</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>renderPlaces();</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>renderPopular();</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>renderFood();</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>renderPhrases();</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>updateFavCount();</span></p>
+<p class="p2"><span class="s1"><span class="Apple-converted-space">            </span></span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>// Render icons</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>lucide.createIcons();</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>// Handle background click on modal to close</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>document.getElementById('detail-modal').addEventListener('click', function(e) {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>if (e.target === this) {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>closeModal();</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>});</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>};</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>// Navigation Controller</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>function switchTab(tabId) {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>activeTab = tabId;</span></p>
+<p class="p2"><span class="s1"><span class="Apple-converted-space">            </span></span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>// Hide all views</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>document.querySelectorAll('.tab-view').forEach(view =&gt; {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>view.classList.add('hidden');</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>});</span></p>
+<p class="p2"><span class="s1"><span class="Apple-converted-space">            </span></span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>// Show target view</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>document.getElementById(`view-${tabId}`).classList.remove('hidden');</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>// Reset navigation colors</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>document.querySelectorAll('.nav-btn').forEach(btn =&gt; {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>btn.classList.remove('text-orange-600', 'font-bold');</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>btn.classList.add('text-slate-400');</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>const textSpan = btn.querySelector('span');</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>if(textSpan) textSpan.classList.replace('font-bold', 'font-medium');</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>});</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>// Set active navigation button</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>const activeNavBtn = document.getElementById(`nav-${tabId === 'favorites' ? 'places' : tabId}`);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>if (activeNavBtn &amp;&amp; tabId !== 'favorites') {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>activeNavBtn.classList.remove('text-slate-400');</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>activeNavBtn.classList.add('text-orange-600');</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>const textSpan = activeNavBtn.querySelector('span');</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>if(textSpan) textSpan.classList.replace('font-medium', 'font-bold');</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>// Update sub-tabs in header if applicable</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>document.querySelectorAll('[id^="tab-btn-"]').forEach(btn =&gt; {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>btn.className = "py-2.5 rounded-xl text-center transition-all text-slate-600 hover:text-slate-900 flex flex-col items-center justify-center gap-1";</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>});</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>const activeSubTab = document.getElementById(`tab-btn-${tabId}`);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>if (activeSubTab) {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>activeSubTab.className = "py-2.5 rounded-xl text-center transition-all bg-white text-slate-900 shadow-sm flex flex-col items-center justify-center gap-1";</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>// Special triggers</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>if (tabId === 'favorites') {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>renderFavorites();</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>// Scroll up</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>document.querySelector('main').scrollTop = 0;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>// Render functions</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>function renderPlaces() {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>const container = document.getElementById('places-list');</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>container.innerHTML = '';</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>const filtered = places.filter(p =&gt; currentPlacesFilter === 'all' || p.city === currentPlacesFilter);</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>filtered.forEach(p =&gt; {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>const isFav = activeFavorites.some(f =&gt; f.id === p.id &amp;&amp; f.category === 'places');</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>const card = `</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;div class="bg-white rounded-3xl border border-slate-100 p-5 shadow-sm hover:shadow-md transition-all relative overflow-hidden group"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;div class="absolute right-0 top-0 w-24 h-24 bg-gradient-to-bl ${p.bg_color} rounded-bl-full z-0 pointer-events-none transition-all duration-300 group-hover:scale-110"&gt;&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;div class="relative z-10"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;div class="flex items-center justify-between mb-2"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;span class="text-xs font-bold text-orange-600 tracking-wide uppercase bg-orange-50 px-2.5 py-0.5 rounded-full"&gt;${p.tag}&lt;/span&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;div class="flex space-x-2"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                                    </span>&lt;button onclick="toggleFavorite('places', '${p.id}', event)" class="p-1.5 rounded-full bg-slate-50 hover:bg-slate-100 text-slate-400 hover:text-rose-500 transition-colors"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                                        </span>&lt;i data-lucide="heart" class="w-4 h-4 ${isFav ? 'fill-rose-500 text-rose-500' : ''}"&gt;&lt;/i&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                                    </span>&lt;/button&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;h4 class="font-bold text-slate-900 text-lg flex items-center gap-2"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;span class="text-xl"&gt;${p.emoji}&lt;/span&gt; ${p.title_es}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;/h4&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;p class="text-[11px] font-bold text-slate-400 mt-0.5 tracking-wider font-mono"&gt;${p.title_kr}&lt;/p&gt;</span></p>
+<p class="p2"><span class="s1"><span class="Apple-converted-space">                            </span></span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;!-- Address Info --&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;p class="text-[10px] text-slate-500 mt-2 flex items-center gap-1"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;i data-lucide="map-pin" class="w-3.5 h-3.5 text-orange-400 shrink-0"&gt;&lt;/i&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;span class="truncate" title="${p.address_kr}"&gt;${p.address_kr}&lt;/span&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;/p&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;p class="text-xs text-slate-600 mt-3 leading-relaxed line-clamp-2"&gt;${p.desc_es}&lt;/p&gt;</span></p>
+<p class="p2"><span class="s1"><span class="Apple-converted-space">                            </span></span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;div class="mt-4 pt-3 border-t border-slate-100 flex justify-between items-center"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;button onclick="showDetail('places', '${p.id}')" class="text-xs font-semibold text-orange-600 hover:text-orange-700 flex items-center gap-1 group/btn"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                                    </span>Ver detalles &lt;i data-lucide="arrow-right" class="w-3.5 h-3.5 transform transition-transform group-hover/btn:translate-x-0.5"&gt;&lt;/i&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;/button&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;div class="flex gap-1.5"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                                    </span>&lt;a href="https://map.kakao.com/?q=${encodeURIComponent(p.kakao_query)}" target="_blank" class="text-[10px] font-bold text-blue-600 hover:text-blue-800 bg-blue-50 px-2.5 py-1.5 rounded-xl flex items-center gap-1 transition-colors"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                                        </span>&lt;i data-lucide="map" class="w-3 h-3"&gt;&lt;/i&gt; Kakao Map</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                                    </span>&lt;/a&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                                    </span>&lt;button onclick="showQuickKorean('${p.title_es}', '${p.title_kr}')" class="text-[10px] font-bold text-slate-500 hover:text-slate-800 bg-slate-100 px-2.5 py-1.5 rounded-xl flex items-center gap-1"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                                        </span>&lt;i data-lucide="languages" class="w-3 h-3"&gt;&lt;/i&gt; Taxi</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                                    </span>&lt;/button&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>`;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>container.insertAdjacentHTML('beforeend', card);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>});</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>lucide.createIcons();</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>function renderPopular() {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>const container = document.getElementById('popular-list');</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>container.innerHTML = '';</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>popular.forEach(p =&gt; {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>const isFav = activeFavorites.some(f =&gt; f.id === p.id &amp;&amp; f.category === 'popular');</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>const card = `</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;div class="bg-white rounded-3xl border border-slate-100 p-5 shadow-sm hover:shadow-md transition-all relative overflow-hidden group"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;div class="absolute right-0 top-0 w-24 h-24 bg-gradient-to-bl ${p.bg_color} rounded-bl-full z-0 pointer-events-none"&gt;&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;div class="relative z-10"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;div class="flex items-center justify-between mb-2"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;span class="text-xs font-bold text-amber-600 tracking-wide uppercase bg-amber-50 px-2.5 py-0.5 rounded-full"&gt;${p.tag}&lt;/span&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;button onclick="toggleFavorite('popular', '${p.id}', event)" class="p-1.5 rounded-full bg-slate-50 hover:bg-slate-100 text-slate-400 hover:text-rose-500 transition-colors"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                                    </span>&lt;i data-lucide="heart" class="w-4 h-4 ${isFav ? 'fill-rose-500 text-rose-500' : ''}"&gt;&lt;/i&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;/button&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;h4 class="font-bold text-slate-900 text-lg flex items-center gap-2"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;span class="text-xl"&gt;${p.emoji}&lt;/span&gt; ${p.title_es}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;/h4&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;p class="text-[11px] font-bold text-slate-400 mt-0.5 tracking-wider font-mono"&gt;${p.title_kr}&lt;/p&gt;</span></p>
+<p class="p2"><span class="s1"><span class="Apple-converted-space">                            </span></span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;!-- Address Info --&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;p class="text-[10px] text-slate-500 mt-2 flex items-center gap-1"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;i data-lucide="map-pin" class="w-3.5 h-3.5 text-amber-400 shrink-0"&gt;&lt;/i&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;span class="truncate" title="${p.address_kr}"&gt;${p.address_kr}&lt;/span&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;/p&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;p class="text-xs text-slate-600 mt-3 leading-relaxed line-clamp-2"&gt;${p.desc_es}&lt;/p&gt;</span></p>
+<p class="p2"><span class="s1"><span class="Apple-converted-space">                            </span></span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;div class="mt-4 pt-3 border-t border-slate-100 flex justify-between items-center"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;button onclick="showDetail('popular', '${p.id}')" class="text-xs font-semibold text-amber-600 hover:text-amber-700 flex items-center gap-1 group/btn"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                                    </span>Ver detalles &lt;i data-lucide="arrow-right" class="w-3.5 h-3.5 transform transition-transform group-hover/btn:translate-x-0.5"&gt;&lt;/i&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;/button&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;div class="flex gap-1.5"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                                    </span>&lt;a href="https://map.kakao.com/?q=${encodeURIComponent(p.kakao_query)}" target="_blank" class="text-[10px] font-bold text-blue-600 hover:text-blue-800 bg-blue-50 px-2.5 py-1.5 rounded-xl flex items-center gap-1 transition-colors"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                                        </span>&lt;i data-lucide="map" class="w-3 h-3"&gt;&lt;/i&gt; Kakao Map</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                                    </span>&lt;/a&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                                    </span>&lt;button onclick="showQuickKorean('${p.title_es}', '${p.title_kr}')" class="text-[10px] font-bold text-slate-500 hover:text-slate-800 bg-slate-100 px-2.5 py-1.5 rounded-xl flex items-center gap-1"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                                        </span>&lt;i data-lucide="languages" class="w-3 h-3"&gt;&lt;/i&gt; Taxi</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                                    </span>&lt;/button&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>`;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>container.insertAdjacentHTML('beforeend', card);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>});</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>lucide.createIcons();</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>function renderFood() {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>const container = document.getElementById('food-list');</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>container.innerHTML = '';</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>const filtered = foods.filter(f =&gt; currentFoodFilter === 'all' || f.type === currentFoodFilter);</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>filtered.forEach(f =&gt; {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>const isFav = activeFavorites.some(fav =&gt; fav.id === f.id &amp;&amp; fav.category === 'food');</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>const googleQuery = `comida coreana ${f.name_es}`;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>const card = `</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;div class="bg-white rounded-3xl border border-slate-100 p-4 shadow-sm hover:shadow-md transition-all flex items-start gap-4 relative"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;div class="w-14 h-14 rounded-2xl bg-emerald-50 border border-emerald-100 flex items-center justify-center text-3xl shrink-0"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>${f.emoji}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;div class="flex-1 min-w-0"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;div class="flex items-center justify-between"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;h4 class="font-bold text-slate-900 text-base truncate pr-6"&gt;${f.name_es}&lt;/h4&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;button onclick="toggleFavorite('food', ${f.id}, event)" class="absolute right-4 top-4 p-1.5 rounded-full bg-slate-50 hover:bg-slate-100 text-slate-400 hover:text-rose-500 transition-colors"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                                    </span>&lt;i data-lucide="heart" class="w-4 h-4 ${isFav ? 'fill-rose-500 text-rose-500' : ''}"&gt;&lt;/i&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;/button&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;p class="text-[11px] font-bold text-emerald-600 tracking-wider font-mono"&gt;${f.name_kr}&lt;/p&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;p class="text-xs text-slate-500 mt-2 leading-relaxed"&gt;${f.desc}&lt;/p&gt;</span></p>
+<p class="p2"><span class="s1"><span class="Apple-converted-space">                            </span></span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;div class="mt-3 flex items-center gap-1.5 bg-slate-50 border border-slate-100 rounded-2xl p-2.5 text-[11px] text-slate-600"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;i data-lucide="info" class="w-4 h-4 text-emerald-500 shrink-0"&gt;&lt;/i&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;span&gt;&lt;strong class="text-slate-800"&gt;Consejo:&lt;/strong&gt; ${f.tip}&lt;/span&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;/div&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;div class="mt-3 flex justify-end gap-1.5"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;a href="https://www.google.com/search?q=${encodeURIComponent(googleQuery)}" target="_blank" class="text-[10px] font-bold text-blue-600 hover:text-blue-800 bg-blue-50 px-3 py-1.5 rounded-xl flex items-center gap-1 transition-colors"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                                    </span>&lt;i data-lucide="search" class="w-3.5 h-3.5"&gt;&lt;/i&gt; Google Info</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;/a&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;button onclick="showQuickKorean('${f.name_es}', '${f.name_kr}')" class="text-[10px] font-bold text-slate-500 hover:text-slate-800 bg-slate-100 px-3 py-1.5 rounded-xl flex items-center gap-1"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                                    </span>&lt;i data-lucide="smartphone" class="w-3 h-3"&gt;&lt;/i&gt; Mostrar</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;/button&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>`;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>container.insertAdjacentHTML('beforeend', card);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>});</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>lucide.createIcons();</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>function renderPhrases() {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>const container = document.getElementById('phrases-list');</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>container.innerHTML = '';</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>phrases.forEach((ph, index) =&gt; {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>const element = `</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;div class="bg-white rounded-3xl border border-slate-100 p-4 shadow-sm relative group hover:border-blue-200 transition-all"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;div class="flex items-start justify-between gap-4"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;div class="min-w-0 flex-1"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;p class="text-xs font-semibold text-blue-600 tracking-wide mb-1 uppercase"&gt;Frase #${index+1}&lt;/p&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;p class="text-base font-bold text-slate-900 font-mono tracking-wide break-words"&gt;${ph.kr}&lt;/p&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;p class="text-[11px] text-slate-400 font-medium italic mt-0.5"&gt;${ph.pr}&lt;/p&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;p class="text-xs text-slate-600 mt-2 font-medium bg-slate-50 px-3 py-1.5 rounded-xl leading-relaxed"&gt;${ph.es}&lt;/p&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;div class="flex flex-col gap-1.5 shrink-0"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;button onclick="copyToClipboard('${ph.kr}')" class="p-2.5 rounded-xl bg-slate-50 hover:bg-slate-100 text-slate-500 hover:text-slate-800 transition-colors" title="Copiar texto coreano"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                                    </span>&lt;i data-lucide="copy" class="w-4 h-4"&gt;&lt;/i&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;/button&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;button onclick="showQuickKorean('${ph.es}', '${ph.kr}')" class="p-2.5 rounded-xl bg-blue-50 hover:bg-blue-100 text-blue-600 hover:text-blue-800 transition-colors" title="Mostrar en pantalla completa"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                                    </span>&lt;i data-lucide="expand" class="w-4 h-4"&gt;&lt;/i&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;/button&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>`;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>container.insertAdjacentHTML('beforeend', element);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>});</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>lucide.createIcons();</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>function renderFavorites() {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>const container = document.getElementById('favorites-list');</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>container.innerHTML = '';</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>if (activeFavorites.length === 0) {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>container.innerHTML = `</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;div class="text-center py-12 px-4 bg-slate-50 rounded-3xl border border-dashed border-slate-200"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;div class="text-4xl mb-3"&gt;💝&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;h4 class="font-bold text-slate-900 text-sm"&gt;Tu plan está vacío&lt;/h4&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;p class="text-xs text-slate-400 mt-1 max-w-[240px] mx-auto"&gt;Toca el ícono de corazón en cualquier lugar o plato de comida para guardarlo aquí.&lt;/p&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;button onclick="switchTab('places')" class="mt-4 px-4 py-2 bg-orange-500 hover:bg-orange-600 text-white text-xs font-bold rounded-full shadow transition-all"&gt;Explorar lugares&lt;/button&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>`;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>return;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>activeFavorites.forEach(fav =&gt; {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>let item = null;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>if (fav.category === 'places') {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>item = places.find(p =&gt; p.id === fav.id);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>} else if (fav.category === 'popular') {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>item = popular.find(p =&gt; p.id === fav.id);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>} else if (fav.category === 'food') {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>item = foods.find(f =&gt; f.id === fav.id);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>if (!item) return;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>const isPlace = fav.category === 'places' || fav.category === 'popular';</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>const tagColor = fav.category === 'food' ? 'bg-emerald-50 text-emerald-700' : (fav.category === 'popular' ? 'bg-amber-50 text-amber-700' : 'bg-orange-50 text-orange-700');</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>const tagLabel = fav.category === 'food' ? 'Comida' : (fav.category === 'popular' ? 'Popular' : 'Ruta');</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>const card = `</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;div class="bg-white rounded-3xl border border-slate-100 p-4 shadow-sm flex items-center justify-between gap-4"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;div class="flex items-center gap-3 min-w-0"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;span class="text-2xl"&gt;${item.emoji}&lt;/span&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;div class="min-w-0"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;span class="text-[9px] font-bold tracking-wider uppercase ${tagColor} px-2 py-0.5 rounded-full"&gt;${tagLabel}&lt;/span&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;h4 class="font-bold text-slate-900 text-sm truncate mt-1"&gt;${isPlace ? item.title_es : item.name_es}&lt;/h4&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;p class="text-[10px] font-mono font-bold text-slate-400 truncate"&gt;${isPlace ? item.title_kr : item.name_kr}&lt;/p&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;div class="flex items-center space-x-2 shrink-0"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;!-- Conditional Google Search Link for Foods in Favorites --&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>${fav.category === 'food' ? `</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;a href="https://www.google.com/search?q=${encodeURIComponent('comida coreana ' + item.name_es)}" target="_blank" class="p-2 bg-blue-50 hover:bg-blue-100 text-blue-600 rounded-xl" title="Buscar en Google"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;i data-lucide="search" class="w-4 h-4"&gt;&lt;/i&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;/a&gt;` : ''}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>${isPlace ? `</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;a href="https://map.kakao.com/?q=${encodeURIComponent(item.kakao_query)}" target="_blank" class="p-2 bg-blue-50 hover:bg-blue-100 text-blue-600 rounded-xl" title="Ver en Kakao Map"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;i data-lucide="map" class="w-4 h-4"&gt;&lt;/i&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;/a&gt;` : ''}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;button onclick="showQuickKorean('${isPlace ? item.title_es : item.name_es}', '${isPlace ? item.title_kr : item.name_kr}')" class="p-2 bg-slate-100 hover:bg-slate-200 text-slate-600 rounded-xl" title="Mostrar en pantalla completa"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;i data-lucide="smartphone" class="w-4 h-4"&gt;&lt;/i&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;/button&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;button onclick="toggleFavorite('${fav.category}', ${typeof fav.id === 'string' ? `'${fav.id}'` : fav.id}, event)" class="p-2 bg-rose-50 hover:bg-rose-100 text-rose-500 rounded-xl" title="Eliminar de favoritos"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;i data-lucide="trash-2" class="w-4 h-4"&gt;&lt;/i&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;/button&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>`;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>container.insertAdjacentHTML('beforeend', card);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>});</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>lucide.createIcons();</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>// Filters</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>function filterPlaces(city) {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>currentPlacesFilter = city;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>document.querySelectorAll('#places-filter button').forEach(btn =&gt; {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>btn.className = "place-filter-btn px-2.5 py-1 text-[10px] font-semibold rounded-full bg-white border border-slate-200 text-slate-600 hover:bg-slate-50 transition-all";</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>});</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>event.target.className = "place-filter-btn px-2.5 py-1 text-[10px] font-semibold rounded-full bg-slate-900 text-white transition-all";</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>renderPlaces();</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>// Food Filtering</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>function filterFood(type) {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>currentFoodFilter = type;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>document.querySelectorAll('#food-filter button').forEach(btn =&gt; {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>btn.className = "food-filter-btn px-2 py-1 text-[10px] font-semibold rounded-full bg-white border border-slate-200 text-slate-600 hover:bg-slate-50 transition-all";</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>});</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>event.target.className = "food-filter-btn px-2 py-1 text-[10px] font-semibold rounded-full bg-slate-900 text-white transition-all";</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>renderFood();</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>// Favorites core logic</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>function toggleFavorite(category, id, e) {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>if (e) e.stopPropagation();</span></p>
+<p class="p2"><span class="s1"><span class="Apple-converted-space">            </span></span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>const index = activeFavorites.findIndex(f =&gt; f.category === category &amp;&amp; f.id === id);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>if (index &gt; -1) {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>activeFavorites.splice(index, 1);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>showToast("Eliminado de favoritos 💔");</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>} else {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>activeFavorites.push({ category, id });</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>showToast("¡Añadido a favoritos! ❤️");</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>}</span></p>
+<p class="p2"><span class="s1"><span class="Apple-converted-space">            </span></span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>// Save state</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>localStorage.setItem('busan_travel_favs', JSON.stringify(activeFavorites));</span></p>
+<p class="p2"><span class="s1"><span class="Apple-converted-space">            </span></span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>updateFavCount();</span></p>
+<p class="p2"><span class="s1"><span class="Apple-converted-space">            </span></span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>// Rerender active views to sync hearts</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>if (activeTab === 'places') renderPlaces();</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>if (activeTab === 'popular') renderPopular();</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>if (activeTab === 'food') renderFood();</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>if (activeTab === 'favorites') renderFavorites();</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>function updateFavCount() {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>document.getElementById('fav-count').textContent = activeFavorites.length;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>// Search Engine</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>function handleSearch() {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>const query = document.getElementById('search-input').value.toLowerCase().trim();</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>if (!query) {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>// Return to normal render matching standard state</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>renderPlaces();</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>renderPopular();</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>renderFood();</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>renderPhrases();</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>return;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>// Search places</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>const filteredPlaces = places.filter(p =&gt; p.title_es.toLowerCase().includes(query) || p.title_kr.includes(query) || p.desc_es.toLowerCase().includes(query));</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>const placesContainer = document.getElementById('places-list');</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>placesContainer.innerHTML = '';</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>filteredPlaces.forEach(p =&gt; {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>const isFav = activeFavorites.some(f =&gt; f.id === p.id &amp;&amp; f.category === 'places');</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>placesContainer.insertAdjacentHTML('beforeend', createSearchCard('places', p, isFav));</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>});</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>// Search popular</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>const filteredPopular = popular.filter(p =&gt; p.title_es.toLowerCase().includes(query) || p.title_kr.includes(query) || p.desc_es.toLowerCase().includes(query));</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>const popularContainer = document.getElementById('popular-list');</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>popularContainer.innerHTML = '';</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>filteredPopular.forEach(p =&gt; {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>const isFav = activeFavorites.some(f =&gt; f.id === p.id &amp;&amp; f.category === 'popular');</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>popularContainer.insertAdjacentHTML('beforeend', createSearchCard('popular', p, isFav));</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>});</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>// Search food</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>const filteredFood = foods.filter(f =&gt; f.name_es.toLowerCase().includes(query) || f.name_kr.includes(query) || f.desc.toLowerCase().includes(query));</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>const foodContainer = document.getElementById('food-list');</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>foodContainer.innerHTML = '';</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>filteredFood.forEach(f =&gt; {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>const isFav = activeFavorites.some(fav =&gt; fav.id === f.id &amp;&amp; fav.category === 'food');</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>foodContainer.insertAdjacentHTML('beforeend', createSearchFoodCard(f, isFav));</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>});</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>// Search phrases</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>const filteredPhrases = phrases.filter(ph =&gt; ph.es.toLowerCase().includes(query) || ph.kr.includes(query));</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>const phrasesContainer = document.getElementById('phrases-list');</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>phrasesContainer.innerHTML = '';</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>filteredPhrases.forEach((ph, index) =&gt; {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>phrasesContainer.insertAdjacentHTML('beforeend', createSearchPhraseCard(ph, index));</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>});</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>lucide.createIcons();</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>function createSearchCard(category, p, isFav) {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>return `</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;div class="bg-white rounded-3xl border border-slate-100 p-5 shadow-sm hover:shadow-md transition-all relative overflow-hidden"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;div class="relative z-10"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;div class="flex items-center justify-between mb-2"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;span class="text-[10px] font-bold text-orange-600 tracking-wide uppercase bg-orange-50 px-2.5 py-0.5 rounded-full"&gt;${p.city.toUpperCase()}&lt;/span&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;button onclick="toggleFavorite('${category}', '${p.id}', event)" class="p-1.5 rounded-full bg-slate-50 hover:bg-slate-100 text-slate-400 hover:text-rose-500 transition-colors"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;i data-lucide="heart" class="w-4 h-4 ${isFav ? 'fill-rose-500 text-rose-500' : ''}"&gt;&lt;/i&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;/button&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;h4 class="font-bold text-slate-900 text-base flex items-center gap-2"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;span class="text-xl"&gt;${p.emoji}&lt;/span&gt; ${p.title_es}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;/h4&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;p class="text-[10px] font-bold text-slate-400 font-mono tracking-wider"&gt;${p.title_kr}&lt;/p&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;p class="text-[10px] text-slate-500 mt-1 flex items-center gap-1"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;i data-lucide="map-pin" class="w-3 h-3 text-orange-400"&gt;&lt;/i&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;span&gt;${p.address_kr}&lt;/span&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;/p&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;p class="text-xs text-slate-600 mt-2 leading-relaxed"&gt;${p.desc_es}&lt;/p&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;div class="mt-4 pt-3 border-t border-slate-100 flex justify-between items-center"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;button onclick="showDetail('${category}', '${p.id}')" class="text-xs font-semibold text-orange-600 hover:text-orange-700 flex items-center gap-1"&gt;Ver detalles&lt;/button&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;div class="flex gap-1.5"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;a href="https://map.kakao.com/?q=${encodeURIComponent(p.kakao_query)}" target="_blank" class="text-[10px] font-bold text-blue-600 hover:text-blue-800 bg-blue-50 px-2.5 py-1.5 rounded-xl flex items-center gap-1 transition-colors"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                                    </span>&lt;i data-lucide="map" class="w-3 h-3"&gt;&lt;/i&gt; Kakao Map</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;/a&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;button onclick="showQuickKorean('${p.title_es}', '${p.title_kr}')" class="text-[10px] font-bold text-slate-500 hover:text-slate-800 bg-slate-100 px-2.5 py-1.5 rounded-xl flex items-center gap-1"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                                    </span>&lt;i data-lucide="languages" class="w-3 h-3"&gt;&lt;/i&gt; Taxi</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;/button&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>`;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>function createSearchFoodCard(f, isFav) {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>const googleQuery = `comida coreana ${f.name_es}`;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>return `</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;div class="bg-white rounded-3xl border border-slate-100 p-4 shadow-sm flex items-start gap-4 relative"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;div class="w-12 h-12 rounded-2xl bg-emerald-50 border border-emerald-100 flex items-center justify-center text-2xl shrink-0"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>${f.emoji}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;div class="flex-1 min-w-0"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;div class="flex items-center justify-between"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;h4 class="font-bold text-slate-900 text-sm truncate pr-6"&gt;${f.name_es}&lt;/h4&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;button onclick="toggleFavorite('food', ${f.id}, event)" class="absolute right-4 top-4 p-1.5 rounded-full bg-slate-50 hover:bg-slate-100 text-slate-400 hover:text-rose-500 transition-colors"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;i data-lucide="heart" class="w-4 h-4 ${isFav ? 'fill-rose-500 text-rose-500' : ''}"&gt;&lt;/i&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;/button&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;p class="text-[10px] font-bold text-emerald-600 font-mono tracking-wider"&gt;${f.name_kr}&lt;/p&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;p class="text-xs text-slate-500 mt-1.5 leading-relaxed"&gt;${f.desc}&lt;/p&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;div class="mt-3 flex justify-end gap-1.5"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;a href="https://www.google.com/search?q=${encodeURIComponent(googleQuery)}" target="_blank" class="text-[10px] font-bold text-blue-600 hover:text-blue-800 bg-blue-50 px-3 py-1.5 rounded-xl flex items-center gap-1 transition-colors"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;i data-lucide="search" class="w-3.5 h-3.5"&gt;&lt;/i&gt; Google Info</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;/a&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;button onclick="showQuickKorean('${f.name_es}', '${f.name_kr}')" class="text-[10px] font-bold text-slate-500 hover:text-slate-800 bg-slate-100 px-3 py-1.5 rounded-xl flex items-center gap-1"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;i data-lucide="smartphone" class="w-3 h-3"&gt;&lt;/i&gt; Mostrar</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;/button&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>`;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>function createSearchPhraseCard(ph, index) {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>return `</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;div class="bg-white rounded-3xl border border-slate-100 p-4 shadow-sm relative group hover:border-blue-200 transition-all"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;div class="flex items-start justify-between gap-4"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;div class="min-w-0 flex-1"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;p class="text-xs font-semibold text-blue-600 tracking-wide mb-1"&gt;Frase #${index+1}&lt;/p&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;p class="text-base font-bold text-slate-900 font-mono tracking-wide break-words"&gt;${ph.kr}&lt;/p&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;p class="text-[11px] text-slate-400 font-medium italic mt-0.5"&gt;${ph.pr}&lt;/p&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;p class="text-xs text-slate-600 mt-2 font-medium bg-slate-50 px-3 py-1.5 rounded-xl leading-relaxed"&gt;${ph.es}&lt;/p&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;div class="flex flex-col gap-1.5 shrink-0"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;button onclick="copyToClipboard('${ph.kr}')" class="p-2.5 rounded-xl bg-slate-50 hover:bg-slate-100 text-slate-500 hover:text-slate-800 transition-colors"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;i data-lucide="copy" class="w-4 h-4"&gt;&lt;/i&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;/button&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>`;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>// Details Modal Manager</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>function showDetail(category, id) {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>let item = null;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>if (category === 'places') {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>item = places.find(p =&gt; p.id === id);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>} else if (category === 'popular') {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>item = popular.find(p =&gt; p.id === id);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>if (!item) return;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>const modalBody = document.getElementById('modal-body-content');</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>modalBody.innerHTML = '';</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>const isFav = activeFavorites.some(f =&gt; f.id === item.id &amp;&amp; f.category === category);</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>let detailHtml = `</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;div class="text-center pb-4 border-b border-slate-100 mb-5"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;div class="text-5xl my-4 animate-bounce duration-1000"&gt;${item.emoji}&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;span class="text-xs font-bold uppercase tracking-widest bg-orange-100 text-orange-800 px-3.5 py-1 rounded-full"&gt;${item.tag || 'Lugar'}&lt;/span&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;h3 class="text-xl font-extrabold text-slate-950 mt-3"&gt;${item.title_es}&lt;/h3&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;p class="text-sm font-bold text-slate-400 font-mono tracking-wider mt-1"&gt;${item.title_kr}&lt;/p&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</span></p>
+<p class="p2"><span class="s1"><span class="Apple-converted-space">                </span></span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;div class="space-y-4"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;!-- Address Info Box --&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;div class="bg-blue-50/60 border border-blue-100 rounded-2xl p-4"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;h5 class="text-xs font-bold text-blue-800 uppercase tracking-wider flex items-center gap-1 mb-1.5"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;i data-lucide="map-pin" class="w-4 h-4"&gt;&lt;/i&gt; Dirección (주소)</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;/h5&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;p class="text-sm text-slate-900 font-bold font-mono"&gt;${item.address_kr}&lt;/p&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;p class="text-[11px] text-slate-500 mt-1"&gt;${item.address_es}&lt;/p&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;div class="mt-3 flex gap-2"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;a href="https://map.kakao.com/?q=${encodeURIComponent(item.kakao_query)}" target="_blank" class="inline-flex items-center gap-1.5 bg-yellow-400 hover:bg-yellow-500 text-slate-900 text-xs font-bold px-3 py-2 rounded-xl transition-all shadow-sm"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;i data-lucide="navigation" class="w-3.5 h-3.5"&gt;&lt;/i&gt; Ver en Kakao Map</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;/a&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;button onclick="copyToClipboard('${item.address_kr}')" class="inline-flex items-center gap-1.5 bg-white border border-slate-200 text-slate-700 hover:bg-slate-50 text-xs font-semibold px-3 py-2 rounded-xl transition-all"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;i data-lucide="copy" class="w-3.5 h-3.5"&gt;&lt;/i&gt; Copiar Dirección</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;/button&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;h5 class="text-xs font-bold text-slate-400 uppercase tracking-wider mb-1"&gt;¿De qué se trata?&lt;/h5&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;p class="text-sm text-slate-700 leading-relaxed"&gt;${item.desc_es}&lt;/p&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>`;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>if (item.magia_es) {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>detailHtml += `</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;div class="bg-orange-50/50 border border-orange-100 rounded-2xl p-4"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;h5 class="text-xs font-bold text-orange-800 uppercase tracking-wider flex items-center gap-1 mb-1"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;i data-lucide="sparkles" class="w-4 h-4"&gt;&lt;/i&gt; El toque mágico</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;/h5&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;p class="text-sm text-slate-700 leading-relaxed"&gt;${item.magia_es}&lt;/p&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>`;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>detailHtml += `</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;div class="bg-slate-50 border border-slate-100 rounded-2xl p-4"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;h5 class="text-xs font-bold text-slate-500 uppercase tracking-wider flex items-center gap-1 mb-1"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;i data-lucide="lightbulb" class="w-4 h-4 text-amber-500"&gt;&lt;/i&gt; Consejo práctico</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;/h5&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;p class="text-sm text-slate-600 leading-relaxed"&gt;${item.consejo_es}&lt;/p&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;div class="flex items-center gap-3 pt-4"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;button onclick="toggleFavorite('${category}', '${item.id}', event); showDetail('${category}', '${item.id}')" class="flex-1 py-3 px-4 rounded-2xl border ${isFav ? 'bg-rose-50 border-rose-100 text-rose-600' : 'bg-white border-slate-200 text-slate-700'} text-xs font-bold flex items-center justify-center gap-2 transition-all"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;i data-lucide="heart" class="w-4 h-4 ${isFav ? 'fill-rose-500' : ''}"&gt;&lt;/i&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;span&gt;${isFav ? 'Quitar de mi plan' : 'Guardar en mi plan'}&lt;/span&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;/button&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;button onclick="showQuickKorean('${item.title_es}', '${item.title_kr}')" class="py-3 px-5 rounded-2xl bg-slate-900 hover:bg-slate-900 text-white text-xs font-bold flex items-center justify-center gap-2 shadow-md"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;i data-lucide="languages" class="w-4 h-4 text-orange-400"&gt;&lt;/i&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;span&gt;Mostrar Pantalla&lt;/span&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;/button&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>`;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>modalBody.innerHTML = detailHtml;</span></p>
+<p class="p2"><span class="s1"><span class="Apple-converted-space">            </span></span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>// Show Modal</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>const modal = document.getElementById('detail-modal');</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>modal.classList.remove('hidden');</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>modal.classList.add('flex');</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>setTimeout(() =&gt; {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>document.getElementById('modal-content').classList.remove('translate-y-full');</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>}, 50);</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>lucide.createIcons();</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>// Quick Korean Display Screen for Taxi/Restaurants (Crucial feature for foreigners)</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>function showQuickKorean(esTitle, krTitle) {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>const modalBody = document.getElementById('modal-body-content');</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>modalBody.innerHTML = `</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;div class="text-center py-6"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;p class="text-xs text-slate-400 font-bold uppercase tracking-widest mb-2"&gt;Comunícate fácilmente&lt;/p&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;p class="text-xs text-slate-500 px-6 leading-relaxed"&gt;Muéstrale esta pantalla directamente a un conductor de taxi, camarero o habitante local.&lt;/p&gt;</span></p>
+<p class="p2"><span class="s1"><span class="Apple-converted-space">                    </span></span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;div class="my-8 bg-slate-50 border border-slate-100 rounded-3xl p-8 shadow-inner relative group"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;span class="absolute top-3 right-3 text-slate-300"&gt;🇰🇷&lt;/span&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;h4 class="text-3xl font-black text-slate-950 font-mono tracking-wider break-words select-all" id="target-kr"&gt;${krTitle}&lt;/h4&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;div class="mb-6"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;p class="text-sm font-extrabold text-slate-800"&gt;${esTitle}&lt;/p&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;p class="text-xs text-slate-400 mt-1"&gt;Toca el botón inferior para copiar la palabra en el portapapeles de tu móvil.&lt;/p&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;div class="flex flex-col gap-2"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;button onclick="copyToClipboard('${krTitle}')" class="w-full py-3 px-4 bg-orange-500 hover:bg-orange-600 text-white rounded-2xl text-xs font-bold flex items-center justify-center gap-2 shadow-md transition-colors"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;i data-lucide="copy" class="w-4 h-4"&gt;&lt;/i&gt; Copiar en Coreano</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;/button&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;button onclick="closeModal()" class="w-full py-3 px-4 bg-slate-100 hover:bg-slate-200 text-slate-700 rounded-2xl text-xs font-semibold transition-colors"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>Cerrar ventana</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;/button&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>`;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>// Open Modal if closed</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>const modal = document.getElementById('detail-modal');</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>modal.classList.remove('hidden');</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>modal.classList.add('flex');</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>setTimeout(() =&gt; {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>document.getElementById('modal-content').classList.remove('translate-y-full');</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>}, 50);</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>lucide.createIcons();</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>// Close Modal logic with sliding down animation</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>function closeModal() {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>const modalContent = document.getElementById('modal-content');</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>modalContent.classList.add('translate-y-full');</span></p>
+<p class="p2"><span class="s1"><span class="Apple-converted-space">            </span></span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>setTimeout(() =&gt; {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>const modal = document.getElementById('detail-modal');</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>modal.classList.remove('flex');</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>modal.classList.add('hidden');</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>}, 300);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>// Clipboard copying logic supporting older mobile engines safely</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>function copyToClipboard(text) {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>const tempInput = document.createElement("textarea");</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>tempInput.value = text;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>document.body.appendChild(tempInput);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>tempInput.select();</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>tempInput.setSelectionRange(0, 99999); /* For mobile devices */</span></p>
+<p class="p2"><span class="s1"><span class="Apple-converted-space">            </span></span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>try {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>document.execCommand("copy");</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>showToast("¡Copiado con éxito! 📋");</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>} catch (err) {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>console.error("No se pudo copiar", err);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>}</span></p>
+<p class="p2"><span class="s1"><span class="Apple-converted-space">            </span></span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>document.body.removeChild(tempInput);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>// Dynamic Toast feedback</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>function showToast(message) {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>const toast = document.getElementById('toast');</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>const toastText = document.getElementById('toast-text');</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>toastText.textContent = message;</span></p>
+<p class="p2"><span class="s1"><span class="Apple-converted-space">            </span></span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>toast.classList.remove('opacity-0', 'pointer-events-none');</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>toast.classList.add('opacity-100');</span></p>
+<p class="p2"><span class="s1"><span class="Apple-converted-space">            </span></span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>setTimeout(() =&gt; {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>toast.classList.remove('opacity-100');</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>toast.classList.add('opacity-0', 'pointer-events-none');</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>}, 2000);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;/script&gt;</span></p>
+<p class="p1"><span class="s1">&lt;/body&gt;</span></p>
+<p class="p1"><span class="s1">&lt;/html&gt;</span></p>
+</body>
+</html>
